@@ -1,0 +1,23 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Project specific
+/dataset/
+/datasets/
+/dataset_yolo_cards/
+/dataset_yolo_project/
+/logs/
+/runs/

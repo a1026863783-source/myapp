@@ -1,0 +1,79 @@
+{
+  "image": "/mnt/c/Users/zhou/Desktop/zhenggecahungkou.png",
+  "region_origin": "bottom_left",
+  "note": "Auto-initialized from screenshot; refine with region_calibrator if needed.",
+  "regions_norm": {
+    "my_cards": [
+      0.0865,
+      0.2375,
+      0.9192,
+      0.3434
+    ],
+    "played_left": [
+      0.2,
+      0.42,
+      0.4,
+      0.6
+    ],
+    "played_right": [
+      0.58,
+      0.42,
+      0.8,
+      0.6
+    ],
+    "played_me": [
+      0.34,
+      0.38,
+      0.66,
+      0.57
+    ],
+    "top_cards": [
+      0.4,
+      0.69,
+      0.62,
+      0.83
+    ],
+    "system_pass_banner_left": [
+      0.18,
+      0.42,
+      0.42,
+      0.62
+    ],
+    "system_pass_banner_right": [
+      0.58,
+      0.42,
+      0.82,
+      0.62
+    ],
+    "system_pass_banner_me": [
+      0.38,
+      0.35,
+      0.62,
+      0.55
+    ],
+    "landlord_badge_left": [
+      0.06,
+      0.5,
+      0.18,
+      0.67
+    ],
+    "landlord_badge_right": [
+      0.78,
+      0.5,
+      0.92,
+      0.67
+    ],
+    "landlord_badge_me": [
+      0.38,
+      0.1,
+      0.62,
+      0.28
+    ],
+    "buttons": [
+      0.2,
+      0.32,
+      0.76,
+      0.55
+    ]
+  }
+}
